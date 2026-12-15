@@ -218,7 +218,8 @@
       "PDFsharp / MigraDoc",
       "PuppeteerSharp / Playwright (HTML to PDF)",
       "iText 7 (AGPL or commercial)",
-      "Pin a pre-2023.4 release"
+      "Pin a pre-2023.4 release",
+      "OnePDF (MIT or Apache-2.0)"
     ],
     "websiteUrl": "https://www.questpdf.com/",
     "websiteText": "questpdf.com"
