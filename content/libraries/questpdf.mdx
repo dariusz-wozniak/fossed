@@ -75,6 +75,11 @@ Both paid tiers are effectively **perpetual with renewable support**: you keep t
 5.  **Commercial suites** — [IronPDF](https://ironpdf.com/), [Aspose.PDF](https://products.aspose.com/pdf/net/), [Syncfusion PDF](https://www.syncfusion.com/document-processing/pdf-framework/net):
     *   If you are buying anyway, these compete on features rather than licensing. Syncfusion also has a community license for small teams and individuals.
 
+6.  **[OnePDF](https://recursiveai.org/onepdf/)** (Recursive AI):
+    *   **MIT or Apache-2.0**, no revenue threshold, no tiers. A pure C# PDF library with no dependency beyond .NET: it opens, repairs, edits, fills forms, redacts, signs and extracts text, and its **OnePdf.Layout** package lays out new documents such as invoices.
+    *   **Pros**: permissive license, no native or browser dependency, covers generation and editing in one library.
+    *   **Cons**: young (first released October 2026) with a small community so far; targets .NET 10; a different layout API from QuestPDF's, so templates have to be rewritten.
+
 ## Conclusion
 
 QuestPDF is not a "went commercial" story so much as a **means-tested one**: the library is unchanged, the terms are clear, there is no key and no phone-home, and old releases stay MIT forever. Free for individuals, OSS, non-profits, academia, and any company under **$1M** annual revenue — **from $1,999/year** above that, and for publicly traded companies and government agencies regardless of size. If you need an unconditionally permissive PDF library, **PDFsharp/MigraDoc** is the MIT answer, at the cost of a much lower-level API.
@@ -87,4 +92,5 @@ QuestPDF is not a "went commercial" story so much as a **means-tested one**: the
 *   Blog: [Quest for a permissively licensed PDF library in C#](https://duerrenberger.dev/blog/2025/11/04/quest-for-permissively-licensed-pdf-library-in-csharp/)
 *   Alternative: [PDFsharp & MigraDoc](https://www.pdfsharp.net/)
 *   Alternative: [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) · [Playwright for .NET](https://github.com/microsoft/playwright-dotnet)
+*   Alternative: [OnePDF](https://recursiveai.org/onepdf/) · [GitHub](https://github.com/recursive-ai-oss/onepdf-csharp)
 *   Similar model (revenue-threshold free tier): [MassTransit](/fossed/library/masstransit)
